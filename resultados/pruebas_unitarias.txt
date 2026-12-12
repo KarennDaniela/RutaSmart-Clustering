@@ -1,0 +1,11 @@
+test_cobertura (test_modelo.PruebasAgrupamiento.test_cobertura) ... ok
+test_datos (test_modelo.PruebasAgrupamiento.test_datos) ... ok
+test_rechazo_datos_invalidos (test_modelo.PruebasAgrupamiento.test_rechazo_datos_invalidos) ... ok
+test_reproducibilidad (test_modelo.PruebasAgrupamiento.test_reproducibilidad) ... ok
+test_seleccion_k (test_modelo.PruebasAgrupamiento.test_seleccion_k) ... ok
+test_sin_etiqueta (test_modelo.PruebasAgrupamiento.test_sin_etiqueta) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.284s
+
+OK

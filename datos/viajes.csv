@@ -1,0 +1,601 @@
+id_viaje,origen,destino,hora,tiempo_programado_min,transbordos,ocupacion_pct,lluvia,tiempo_observado_min
+V0001,Portal Norte,Portal Sur,18,59,0,88,0,74
+V0002,Portal Sur,Portal Norte,6,59,0,79,0,68
+V0003,Portal El Dorado,Universidades,7,37,0,90,0,52
+V0004,Portal Sur,Universidades,16,105,1,84,0,116
+V0005,Portal Norte,Portal Sur,14,59,0,68,1,64
+V0006,Portal Sur,Portal Norte,18,59,0,95,0,71
+V0007,Universidades,Portal El Dorado,19,37,0,85,1,54
+V0008,Portal El Dorado,Universidades,7,37,0,100,0,48
+V0009,Universidades,Portal Norte,10,46,0,64,0,50
+V0010,Universidades,Portal Norte,7,46,0,65,0,57
+V0011,Ricaurte,Portal El Dorado,12,122,2,37,0,127
+V0012,Portal Sur,Universidades,19,105,1,79,0,120
+V0013,Portal Sur,Portal Norte,17,59,0,87,1,76
+V0014,Portal Sur,Universidades,19,105,1,55,0,114
+V0015,Portal El Dorado,Universidades,13,37,0,51,0,41
+V0016,Universidades,Portal Norte,17,46,0,52,0,51
+V0017,Portal El Dorado,Universidades,16,37,0,88,0,51
+V0018,Portal El Dorado,Universidades,5,37,0,68,0,37
+V0019,Ricaurte,Portal El Dorado,20,122,2,41,1,132
+V0020,Ricaurte,Portal El Dorado,10,122,2,49,0,127
+V0021,Ricaurte,Portal El Dorado,16,122,2,84,0,137
+V0022,Portal Norte,Universidades,5,46,0,37,1,49
+V0023,Universidades,Portal El Dorado,7,37,0,84,0,49
+V0024,Universidades,Portal Norte,13,46,0,49,0,46
+V0025,Portal El Dorado,Universidades,11,37,0,35,1,37
+V0026,Portal Norte,Universidades,21,46,0,49,0,49
+V0027,Portal Norte,Universidades,19,46,0,63,0,53
+V0028,Portal Norte,Portal Sur,6,59,0,90,0,64
+V0029,Universidades,Portal El Dorado,10,37,0,46,0,37
+V0030,Portal Norte,Portal Sur,18,59,0,80,0,70
+V0031,Portal Sur,Portal Norte,15,59,0,40,0,59
+V0032,Portal Sur,Universidades,5,105,1,68,0,111
+V0033,Universidades,Portal El Dorado,6,37,0,67,0,41
+V0034,Ricaurte,Portal El Dorado,15,122,2,65,0,128
+V0035,Portal Sur,Portal Norte,22,59,0,60,0,62
+V0036,Portal Norte,Universidades,13,46,0,61,0,46
+V0037,Portal El Dorado,Universidades,13,37,0,43,1,37
+V0038,Portal Sur,Universidades,12,105,1,71,1,115
+V0039,Portal El Dorado,Universidades,7,37,0,52,0,41
+V0040,Portal Norte,Portal Sur,10,59,0,82,0,62
+V0041,Portal Norte,Universidades,6,46,0,59,0,49
+V0042,Portal Sur,Portal Norte,14,59,0,43,0,59
+V0043,Ricaurte,Portal El Dorado,10,122,2,61,0,128
+V0044,Ricaurte,Portal El Dorado,9,122,2,84,0,138
+V0045,Portal Norte,Universidades,12,46,0,58,0,51
+V0046,Portal Sur,Universidades,21,105,1,59,0,113
+V0047,Portal Norte,Portal Sur,18,59,0,94,0,73
+V0048,Universidades,Portal El Dorado,18,37,0,59,1,43
+V0049,Portal Norte,Portal Sur,7,59,0,74,0,67
+V0050,Portal Norte,Universidades,15,46,0,76,0,46
+V0051,Ricaurte,Portal El Dorado,18,122,2,77,0,138
+V0052,Ricaurte,Portal El Dorado,5,122,2,56,1,135
+V0053,Ricaurte,Portal El Dorado,7,122,2,64,0,132
+V0054,Universidades,Portal Norte,8,46,0,91,0,52
+V0055,Portal Sur,Universidades,7,105,1,84,1,123
+V0056,Ricaurte,Portal El Dorado,10,122,2,63,0,134
+V0057,Portal El Dorado,Universidades,10,37,0,52,0,37
+V0058,Portal Sur,Portal Norte,16,59,0,78,1,75
+V0059,Portal Norte,Portal Sur,22,59,0,42,0,59
+V0060,Universidades,Portal Norte,13,46,0,60,0,50
+V0061,Portal Norte,Universidades,19,46,0,45,0,50
+V0062,Portal Sur,Universidades,15,105,1,88,0,110
+V0063,Portal Norte,Portal Sur,11,59,0,54,0,59
+V0064,Portal Norte,Universidades,13,46,0,36,1,46
+V0065,Portal Sur,Universidades,19,105,1,59,1,120
+V0066,Portal Norte,Universidades,7,46,0,62,0,52
+V0067,Ricaurte,Portal El Dorado,21,122,2,49,1,131
+V0068,Universidades,Portal Norte,7,46,0,73,1,61
+V0069,Portal Sur,Universidades,5,105,1,70,0,110
+V0070,Portal Sur,Universidades,10,105,1,55,0,105
+V0071,Portal El Dorado,Universidades,5,37,0,97,1,55
+V0072,Universidades,Portal El Dorado,15,37,0,44,0,37
+V0073,Portal Norte,Portal Sur,20,59,0,62,1,59
+V0074,Portal Sur,Universidades,20,105,1,38,0,105
+V0075,Portal El Dorado,Universidades,19,37,0,73,0,45
+V0076,Portal Sur,Universidades,14,105,1,77,0,105
+V0077,Portal Sur,Universidades,11,105,1,59,0,106
+V0078,Universidades,Portal Norte,13,46,0,81,0,46
+V0079,Portal El Dorado,Universidades,11,37,0,54,0,37
+V0080,Portal Sur,Portal Norte,10,59,0,64,0,66
+V0081,Portal Sur,Universidades,10,105,1,81,0,113
+V0082,Portal Sur,Portal Norte,19,59,0,78,0,66
+V0083,Portal Sur,Portal Norte,18,59,0,89,1,75
+V0084,Ricaurte,Portal El Dorado,16,122,2,100,1,150
+V0085,Portal El Dorado,Universidades,21,37,0,37,1,37
+V0086,Universidades,Portal Norte,15,46,0,45,0,46
+V0087,Portal Norte,Portal Sur,9,59,0,67,0,69
+V0088,Portal Sur,Portal Norte,15,59,0,21,0,59
+V0089,Universidades,Portal El Dorado,18,37,0,100,0,42
+V0090,Portal Sur,Portal Norte,21,59,0,31,1,65
+V0091,Universidades,Portal Norte,16,46,0,68,0,58
+V0092,Universidades,Portal El Dorado,11,37,0,59,0,37
+V0093,Portal Sur,Universidades,11,105,1,53,0,109
+V0094,Portal Norte,Portal Sur,21,59,0,53,0,63
+V0095,Portal Sur,Portal Norte,14,59,0,58,0,62
+V0096,Portal Sur,Portal Norte,11,59,0,68,0,63
+V0097,Universidades,Portal Norte,7,46,0,74,0,47
+V0098,Universidades,Portal Norte,15,46,0,57,0,50
+V0099,Universidades,Portal El Dorado,19,37,0,53,1,45
+V0100,Portal Norte,Portal Sur,10,59,0,59,0,59
+V0101,Universidades,Portal Norte,22,46,0,48,0,46
+V0102,Portal Norte,Portal Sur,6,59,0,67,0,68
+V0103,Portal El Dorado,Universidades,6,37,0,85,0,45
+V0104,Universidades,Portal Norte,7,46,0,89,0,56
+V0105,Portal Norte,Universidades,16,46,0,75,1,64
+V0106,Portal Sur,Universidades,15,105,1,33,0,105
+V0107,Portal Sur,Portal Norte,6,59,0,73,0,69
+V0108,Portal Sur,Universidades,17,105,1,76,0,124
+V0109,Portal El Dorado,Universidades,16,37,0,68,0,39
+V0110,Portal Norte,Portal Sur,8,59,0,89,1,83
+V0111,Universidades,Portal El Dorado,16,37,0,61,1,51
+V0112,Portal Sur,Portal Norte,20,59,0,69,0,59
+V0113,Portal Sur,Universidades,8,105,1,67,0,119
+V0114,Portal Norte,Universidades,16,46,0,82,0,62
+V0115,Portal El Dorado,Universidades,10,37,0,71,0,37
+V0116,Universidades,Portal Norte,21,46,0,53,1,50
+V0117,Ricaurte,Portal El Dorado,13,122,2,56,1,133
+V0118,Portal Norte,Portal Sur,10,59,0,60,0,59
+V0119,Ricaurte,Portal El Dorado,12,122,2,31,0,122
+V0120,Portal El Dorado,Universidades,10,37,0,51,1,47
+V0121,Portal Sur,Portal Norte,9,59,0,82,0,68
+V0122,Portal El Dorado,Universidades,16,37,0,86,0,46
+V0123,Portal Norte,Universidades,14,46,0,55,0,55
+V0124,Ricaurte,Portal El Dorado,14,122,2,56,0,130
+V0125,Portal Sur,Universidades,14,105,1,43,0,107
+V0126,Portal El Dorado,Universidades,20,37,0,64,0,39
+V0127,Portal Sur,Universidades,20,105,1,51,1,114
+V0128,Universidades,Portal Norte,8,46,0,50,0,50
+V0129,Universidades,Portal Norte,19,46,0,97,0,62
+V0130,Portal Sur,Portal Norte,15,59,0,11,1,59
+V0131,Portal Norte,Portal Sur,22,59,0,47,0,59
+V0132,Portal Sur,Portal Norte,17,59,0,78,0,69
+V0133,Universidades,Portal El Dorado,8,37,0,87,0,45
+V0134,Universidades,Portal Norte,20,46,0,40,0,46
+V0135,Portal Sur,Universidades,22,105,1,76,1,114
+V0136,Portal Norte,Universidades,6,46,0,81,0,63
+V0137,Ricaurte,Portal El Dorado,7,122,2,70,1,144
+V0138,Universidades,Portal El Dorado,9,37,0,69,1,55
+V0139,Universidades,Portal El Dorado,13,37,0,30,1,37
+V0140,Portal Sur,Universidades,16,105,1,73,0,117
+V0141,Portal El Dorado,Universidades,6,37,0,88,0,51
+V0142,Ricaurte,Portal El Dorado,20,122,2,59,0,136
+V0143,Portal Norte,Universidades,14,46,0,44,0,46
+V0144,Universidades,Portal Norte,11,46,0,47,0,46
+V0145,Portal Norte,Portal Sur,12,59,0,56,0,59
+V0146,Portal Norte,Portal Sur,11,59,0,53,1,60
+V0147,Universidades,Portal El Dorado,13,37,0,33,0,37
+V0148,Universidades,Portal Norte,10,46,0,58,0,46
+V0149,Portal Sur,Universidades,16,105,1,73,0,120
+V0150,Portal El Dorado,Universidades,17,37,0,73,0,42
+V0151,Portal Norte,Portal Sur,7,59,0,59,0,63
+V0152,Ricaurte,Portal El Dorado,16,122,2,59,0,137
+V0153,Portal Sur,Universidades,18,105,1,71,0,111
+V0154,Portal Norte,Universidades,5,46,0,47,0,46
+V0155,Portal Sur,Universidades,13,105,1,63,0,106
+V0156,Universidades,Portal El Dorado,6,37,0,67,0,47
+V0157,Universidades,Portal Norte,19,46,0,52,1,59
+V0158,Portal Norte,Universidades,6,46,0,56,0,54
+V0159,Portal Norte,Portal Sur,20,59,0,66,0,60
+V0160,Ricaurte,Portal El Dorado,9,122,2,70,0,138
+V0161,Ricaurte,Portal El Dorado,14,122,2,62,0,126
+V0162,Universidades,Portal El Dorado,21,37,0,39,0,37
+V0163,Portal El Dorado,Universidades,11,37,0,49,0,37
+V0164,Universidades,Portal Norte,12,46,0,52,1,46
+V0165,Universidades,Portal El Dorado,6,37,0,55,0,46
+V0166,Portal El Dorado,Universidades,22,37,0,50,1,39
+V0167,Portal Norte,Portal Sur,15,59,0,36,0,59
+V0168,Portal Norte,Portal Sur,12,59,0,83,0,61
+V0169,Portal Norte,Portal Sur,11,59,0,64,1,65
+V0170,Portal Norte,Universidades,13,46,0,73,0,46
+V0171,Ricaurte,Portal El Dorado,22,122,2,41,0,124
+V0172,Portal Norte,Universidades,21,46,0,31,1,48
+V0173,Portal Norte,Universidades,14,46,0,67,0,47
+V0174,Portal Norte,Portal Sur,10,59,0,68,1,66
+V0175,Portal Norte,Universidades,20,46,0,61,1,52
+V0176,Portal El Dorado,Universidades,19,37,0,86,0,53
+V0177,Portal El Dorado,Universidades,17,37,0,69,0,44
+V0178,Universidades,Portal Norte,8,46,0,99,0,57
+V0179,Portal Norte,Universidades,22,46,0,51,0,48
+V0180,Ricaurte,Portal El Dorado,22,122,2,43,1,122
+V0181,Portal El Dorado,Universidades,6,37,0,74,0,50
+V0182,Portal Norte,Portal Sur,5,59,0,54,1,67
+V0183,Ricaurte,Portal El Dorado,17,122,2,85,1,144
+V0184,Portal Sur,Portal Norte,12,59,0,66,1,60
+V0185,Portal Sur,Portal Norte,5,59,0,37,0,59
+V0186,Universidades,Portal Norte,12,46,0,40,0,46
+V0187,Portal Sur,Portal Norte,10,59,0,33,1,59
+V0188,Portal Norte,Universidades,9,46,0,89,0,53
+V0189,Universidades,Portal Norte,13,46,0,56,0,47
+V0190,Portal Norte,Universidades,7,46,0,79,0,59
+V0191,Portal Sur,Universidades,5,105,1,21,1,111
+V0192,Portal Norte,Portal Sur,15,59,0,27,0,59
+V0193,Portal Norte,Universidades,20,46,0,63,0,46
+V0194,Ricaurte,Portal El Dorado,20,122,2,51,1,128
+V0195,Ricaurte,Portal El Dorado,15,122,2,72,0,126
+V0196,Portal Sur,Portal Norte,10,59,0,62,0,64
+V0197,Portal El Dorado,Universidades,12,37,0,65,0,38
+V0198,Universidades,Portal El Dorado,11,37,0,47,1,37
+V0199,Portal Sur,Universidades,17,105,1,97,0,123
+V0200,Portal Sur,Portal Norte,15,59,0,58,1,59
+V0201,Portal Norte,Portal Sur,8,59,0,57,0,66
+V0202,Ricaurte,Portal El Dorado,5,122,2,68,0,129
+V0203,Portal El Dorado,Universidades,21,37,0,52,0,37
+V0204,Portal Sur,Portal Norte,9,59,0,58,1,73
+V0205,Portal Norte,Universidades,16,46,0,75,0,59
+V0206,Portal Sur,Portal Norte,9,59,0,78,0,66
+V0207,Portal Sur,Portal Norte,14,59,0,61,0,64
+V0208,Portal Sur,Universidades,15,105,1,36,0,105
+V0209,Ricaurte,Portal El Dorado,14,122,2,46,1,132
+V0210,Universidades,Portal Norte,12,46,0,60,1,49
+V0211,Portal Sur,Portal Norte,17,59,0,60,1,70
+V0212,Universidades,Portal El Dorado,8,37,0,82,0,43
+V0213,Portal Norte,Universidades,13,46,0,55,0,46
+V0214,Universidades,Portal Norte,14,46,0,15,0,46
+V0215,Ricaurte,Portal El Dorado,15,122,2,49,1,128
+V0216,Portal Sur,Universidades,19,105,1,98,1,134
+V0217,Universidades,Portal Norte,5,46,0,56,0,52
+V0218,Ricaurte,Portal El Dorado,20,122,2,60,0,141
+V0219,Portal El Dorado,Universidades,15,37,0,70,0,37
+V0220,Portal El Dorado,Universidades,13,37,0,55,1,41
+V0221,Portal Sur,Universidades,7,105,1,83,1,117
+V0222,Portal Norte,Portal Sur,22,59,0,33,1,59
+V0223,Portal El Dorado,Universidades,20,37,0,67,1,37
+V0224,Universidades,Portal Norte,14,46,0,54,0,46
+V0225,Portal Norte,Portal Sur,13,59,0,56,0,59
+V0226,Ricaurte,Portal El Dorado,6,122,2,74,1,143
+V0227,Portal Norte,Universidades,20,46,0,69,0,46
+V0228,Portal Norte,Universidades,22,46,0,59,1,55
+V0229,Portal Sur,Portal Norte,14,59,0,29,1,59
+V0230,Universidades,Portal Norte,14,46,0,56,1,48
+V0231,Portal Norte,Portal Sur,20,59,0,42,0,59
+V0232,Portal Sur,Universidades,11,105,1,57,0,107
+V0233,Portal Norte,Portal Sur,8,59,0,100,0,72
+V0234,Universidades,Portal El Dorado,6,37,0,61,1,46
+V0235,Universidades,Portal El Dorado,12,37,0,46,0,38
+V0236,Portal Sur,Portal Norte,20,59,0,41,0,59
+V0237,Universidades,Portal El Dorado,9,37,0,72,1,47
+V0238,Portal Norte,Portal Sur,20,59,0,53,0,65
+V0239,Universidades,Portal Norte,14,46,0,52,0,46
+V0240,Portal Norte,Universidades,7,46,0,94,0,65
+V0241,Portal Sur,Portal Norte,7,59,0,60,0,66
+V0242,Portal Sur,Universidades,5,105,1,58,1,116
+V0243,Ricaurte,Portal El Dorado,15,122,2,59,0,126
+V0244,Universidades,Portal El Dorado,8,37,0,83,0,37
+V0245,Portal Norte,Universidades,13,46,0,62,1,46
+V0246,Portal El Dorado,Universidades,5,37,0,48,0,43
+V0247,Portal Norte,Portal Sur,18,59,0,100,0,73
+V0248,Portal El Dorado,Universidades,12,37,0,54,0,37
+V0249,Portal Norte,Universidades,10,46,0,69,1,52
+V0250,Universidades,Portal Norte,7,46,0,80,0,59
+V0251,Universidades,Portal El Dorado,10,37,0,72,0,37
+V0252,Universidades,Portal El Dorado,15,37,0,62,0,37
+V0253,Portal El Dorado,Universidades,8,37,0,83,0,50
+V0254,Ricaurte,Portal El Dorado,13,122,2,50,0,125
+V0255,Portal Sur,Portal Norte,10,59,0,82,0,67
+V0256,Universidades,Portal Norte,12,46,0,67,0,47
+V0257,Universidades,Portal El Dorado,21,37,0,54,0,37
+V0258,Universidades,Portal El Dorado,12,37,0,55,0,37
+V0259,Portal Norte,Universidades,17,46,0,88,0,59
+V0260,Ricaurte,Portal El Dorado,10,122,2,47,1,124
+V0261,Portal Sur,Universidades,9,105,1,78,0,118
+V0262,Portal Sur,Universidades,7,105,1,82,1,126
+V0263,Universidades,Portal El Dorado,8,37,0,45,0,40
+V0264,Portal El Dorado,Universidades,15,37,0,55,1,44
+V0265,Universidades,Portal El Dorado,22,37,0,47,0,37
+V0266,Portal El Dorado,Universidades,12,37,0,70,0,37
+V0267,Portal Sur,Portal Norte,21,59,0,41,0,60
+V0268,Universidades,Portal El Dorado,13,37,0,44,0,37
+V0269,Universidades,Portal Norte,21,46,0,41,0,46
+V0270,Portal Norte,Portal Sur,18,59,0,79,0,79
+V0271,Universidades,Portal El Dorado,13,37,0,57,1,42
+V0272,Portal Norte,Universidades,9,46,0,75,0,61
+V0273,Universidades,Portal El Dorado,19,37,0,67,0,45
+V0274,Portal Norte,Portal Sur,11,59,0,77,0,61
+V0275,Universidades,Portal El Dorado,18,37,0,74,1,45
+V0276,Portal Norte,Universidades,8,46,0,97,1,75
+V0277,Ricaurte,Portal El Dorado,21,122,2,59,0,127
+V0278,Portal El Dorado,Universidades,19,37,0,79,1,50
+V0279,Universidades,Portal Norte,7,46,0,87,0,56
+V0280,Portal El Dorado,Universidades,14,37,0,67,0,38
+V0281,Portal Norte,Portal Sur,22,59,0,54,0,64
+V0282,Universidades,Portal El Dorado,18,37,0,96,0,54
+V0283,Portal Sur,Portal Norte,12,59,0,63,1,60
+V0284,Portal Norte,Universidades,19,46,0,65,0,59
+V0285,Universidades,Portal Norte,10,46,0,51,0,46
+V0286,Portal Sur,Portal Norte,21,59,0,56,1,67
+V0287,Portal Norte,Universidades,7,46,0,62,0,55
+V0288,Portal Sur,Portal Norte,5,59,0,51,0,59
+V0289,Portal Norte,Universidades,16,46,0,76,0,55
+V0290,Portal Norte,Portal Sur,20,59,0,51,0,59
+V0291,Portal Norte,Portal Sur,6,59,0,96,0,72
+V0292,Portal Norte,Universidades,18,46,0,77,0,63
+V0293,Portal Norte,Universidades,11,46,0,47,1,48
+V0294,Ricaurte,Portal El Dorado,7,122,2,71,1,147
+V0295,Portal Norte,Portal Sur,19,59,0,91,0,72
+V0296,Ricaurte,Portal El Dorado,16,122,2,79,0,139
+V0297,Ricaurte,Portal El Dorado,22,122,2,34,0,122
+V0298,Universidades,Portal Norte,16,46,0,54,1,53
+V0299,Universidades,Portal El Dorado,14,37,0,82,0,38
+V0300,Portal El Dorado,Universidades,5,37,0,26,0,37
+V0301,Portal Norte,Universidades,12,46,0,31,0,46
+V0302,Portal Sur,Portal Norte,11,59,0,61,1,59
+V0303,Universidades,Portal Norte,15,46,0,64,0,46
+V0304,Portal Norte,Portal Sur,8,59,0,82,0,72
+V0305,Portal Sur,Universidades,21,105,1,70,0,109
+V0306,Universidades,Portal Norte,6,46,0,100,1,59
+V0307,Portal Norte,Universidades,17,46,0,61,1,53
+V0308,Portal Norte,Portal Sur,12,59,0,53,1,60
+V0309,Portal Sur,Portal Norte,10,59,0,42,0,65
+V0310,Portal Norte,Universidades,9,46,0,70,0,54
+V0311,Portal Norte,Portal Sur,21,59,0,34,1,59
+V0312,Universidades,Portal Norte,16,46,0,97,1,64
+V0313,Portal Norte,Portal Sur,19,59,0,89,0,67
+V0314,Portal Sur,Portal Norte,12,59,0,46,0,59
+V0315,Ricaurte,Portal El Dorado,19,122,2,60,1,136
+V0316,Portal El Dorado,Universidades,13,37,0,56,0,37
+V0317,Portal Sur,Universidades,15,105,1,64,1,116
+V0318,Ricaurte,Portal El Dorado,6,122,2,62,0,143
+V0319,Universidades,Portal El Dorado,12,37,0,56,0,37
+V0320,Portal Sur,Universidades,21,105,1,32,0,108
+V0321,Ricaurte,Portal El Dorado,15,122,2,60,0,125
+V0322,Portal Norte,Universidades,10,46,0,54,0,51
+V0323,Portal Norte,Universidades,7,46,0,78,0,59
+V0324,Portal Sur,Universidades,15,105,1,53,0,105
+V0325,Ricaurte,Portal El Dorado,21,122,2,64,0,135
+V0326,Universidades,Portal El Dorado,22,37,0,61,0,37
+V0327,Ricaurte,Portal El Dorado,5,122,2,79,1,137
+V0328,Portal Norte,Portal Sur,5,59,0,22,0,59
+V0329,Portal Sur,Portal Norte,13,59,0,59,1,59
+V0330,Ricaurte,Portal El Dorado,20,122,2,67,0,130
+V0331,Universidades,Portal El Dorado,7,37,0,45,0,43
+V0332,Portal Sur,Portal Norte,22,59,0,45,0,59
+V0333,Ricaurte,Portal El Dorado,15,122,2,24,0,125
+V0334,Portal El Dorado,Universidades,13,37,0,18,0,37
+V0335,Ricaurte,Portal El Dorado,12,122,2,50,0,122
+V0336,Ricaurte,Portal El Dorado,19,122,2,83,0,142
+V0337,Universidades,Portal El Dorado,20,37,0,61,1,37
+V0338,Universidades,Portal Norte,17,46,0,69,1,59
+V0339,Portal Sur,Universidades,16,105,1,92,1,127
+V0340,Ricaurte,Portal El Dorado,8,122,2,88,1,138
+V0341,Portal Sur,Portal Norte,6,59,0,81,0,71
+V0342,Universidades,Portal Norte,22,46,0,65,1,62
+V0343,Ricaurte,Portal El Dorado,16,122,2,83,0,141
+V0344,Portal Sur,Portal Norte,14,59,0,90,0,64
+V0345,Portal Sur,Portal Norte,17,59,0,75,0,68
+V0346,Portal Norte,Universidades,21,46,0,60,0,53
+V0347,Ricaurte,Portal El Dorado,7,122,2,69,0,136
+V0348,Universidades,Portal El Dorado,12,37,0,69,0,37
+V0349,Portal Norte,Universidades,10,46,0,61,1,46
+V0350,Portal Sur,Portal Norte,6,59,0,91,0,65
+V0351,Portal Sur,Portal Norte,22,59,0,31,0,59
+V0352,Ricaurte,Portal El Dorado,19,122,2,80,0,140
+V0353,Portal Sur,Portal Norte,22,59,0,12,0,59
+V0354,Portal Sur,Universidades,11,105,1,56,0,113
+V0355,Universidades,Portal El Dorado,6,37,0,63,0,42
+V0356,Portal Sur,Universidades,16,105,1,84,1,117
+V0357,Portal Norte,Universidades,22,46,0,52,1,51
+V0358,Portal Sur,Universidades,22,105,1,50,1,111
+V0359,Ricaurte,Portal El Dorado,6,122,2,87,1,146
+V0360,Portal Norte,Universidades,14,46,0,63,0,46
+V0361,Portal Sur,Universidades,16,105,1,96,0,127
+V0362,Portal Norte,Portal Sur,6,59,0,92,1,80
+V0363,Portal Sur,Universidades,11,105,1,52,0,108
+V0364,Portal El Dorado,Universidades,10,37,0,41,0,37
+V0365,Portal Sur,Universidades,9,105,1,88,0,119
+V0366,Portal Sur,Universidades,8,105,1,52,1,121
+V0367,Portal Norte,Portal Sur,14,59,0,11,0,59
+V0368,Portal El Dorado,Universidades,13,37,0,60,0,37
+V0369,Portal Sur,Portal Norte,9,59,0,81,0,79
+V0370,Portal Norte,Portal Sur,13,59,0,46,0,59
+V0371,Portal Sur,Universidades,19,105,1,71,0,124
+V0372,Universidades,Portal Norte,16,46,0,78,0,63
+V0373,Universidades,Portal Norte,16,46,0,66,0,51
+V0374,Portal El Dorado,Universidades,12,37,0,56,0,37
+V0375,Universidades,Portal Norte,13,46,0,28,1,46
+V0376,Universidades,Portal Norte,8,46,0,43,0,50
+V0377,Universidades,Portal El Dorado,9,37,0,55,1,47
+V0378,Portal Norte,Universidades,8,46,0,85,1,62
+V0379,Universidades,Portal El Dorado,18,37,0,65,0,48
+V0380,Portal Sur,Universidades,13,105,1,58,1,110
+V0381,Universidades,Portal Norte,7,46,0,61,0,52
+V0382,Universidades,Portal Norte,13,46,0,38,0,46
+V0383,Portal Sur,Portal Norte,13,59,0,46,0,62
+V0384,Portal Sur,Portal Norte,8,59,0,84,0,62
+V0385,Ricaurte,Portal El Dorado,18,122,2,79,0,139
+V0386,Portal Norte,Portal Sur,12,59,0,25,0,59
+V0387,Portal El Dorado,Universidades,18,37,0,97,0,48
+V0388,Portal Norte,Portal Sur,20,59,0,14,0,59
+V0389,Portal Sur,Universidades,21,105,1,71,0,115
+V0390,Universidades,Portal El Dorado,5,37,0,64,0,39
+V0391,Universidades,Portal Norte,15,46,0,38,0,50
+V0392,Universidades,Portal El Dorado,9,37,0,52,0,39
+V0393,Universidades,Portal El Dorado,20,37,0,68,0,38
+V0394,Universidades,Portal El Dorado,9,37,0,73,0,39
+V0395,Ricaurte,Portal El Dorado,15,122,2,61,1,127
+V0396,Universidades,Portal El Dorado,6,37,0,72,0,40
+V0397,Portal Norte,Portal Sur,17,59,0,89,1,79
+V0398,Ricaurte,Portal El Dorado,9,122,2,79,0,136
+V0399,Ricaurte,Portal El Dorado,19,122,2,67,1,137
+V0400,Portal El Dorado,Universidades,9,37,0,53,0,43
+V0401,Portal Sur,Universidades,18,105,1,77,0,113
+V0402,Portal Sur,Universidades,8,105,1,92,1,117
+V0403,Ricaurte,Portal El Dorado,5,122,2,53,1,134
+V0404,Portal Sur,Universidades,6,105,1,53,0,106
+V0405,Portal Sur,Portal Norte,8,59,0,70,1,67
+V0406,Universidades,Portal El Dorado,20,37,0,44,0,37
+V0407,Portal Sur,Portal Norte,12,59,0,59,0,65
+V0408,Ricaurte,Portal El Dorado,18,122,2,94,0,146
+V0409,Portal Sur,Portal Norte,8,59,0,97,1,79
+V0410,Portal Sur,Portal Norte,19,59,0,71,0,69
+V0411,Portal El Dorado,Universidades,9,37,0,78,1,49
+V0412,Portal El Dorado,Universidades,12,37,0,28,1,37
+V0413,Portal Norte,Universidades,5,46,0,56,1,53
+V0414,Portal Sur,Portal Norte,8,59,0,94,0,62
+V0415,Portal Norte,Portal Sur,9,59,0,93,1,72
+V0416,Portal Norte,Portal Sur,16,59,0,77,0,70
+V0417,Portal Sur,Portal Norte,21,59,0,70,0,60
+V0418,Portal Sur,Portal Norte,14,59,0,63,0,59
+V0419,Universidades,Portal Norte,7,46,0,78,1,60
+V0420,Portal El Dorado,Universidades,15,37,0,45,0,37
+V0421,Portal Sur,Universidades,9,105,1,71,0,117
+V0422,Portal Sur,Universidades,8,105,1,51,0,118
+V0423,Portal Sur,Universidades,21,105,1,38,0,105
+V0424,Universidades,Portal El Dorado,13,37,0,45,0,37
+V0425,Portal El Dorado,Universidades,20,37,0,45,1,38
+V0426,Portal El Dorado,Universidades,22,37,0,62,0,37
+V0427,Portal Sur,Portal Norte,11,59,0,60,0,59
+V0428,Ricaurte,Portal El Dorado,5,122,2,40,1,128
+V0429,Portal El Dorado,Universidades,13,37,0,65,1,40
+V0430,Portal Sur,Universidades,5,105,1,68,0,107
+V0431,Portal Norte,Universidades,18,46,0,56,1,55
+V0432,Portal Norte,Universidades,8,46,0,70,0,64
+V0433,Portal Sur,Universidades,9,105,1,60,1,119
+V0434,Portal Norte,Portal Sur,16,59,0,81,0,77
+V0435,Portal Norte,Portal Sur,13,59,0,70,0,59
+V0436,Portal Sur,Universidades,19,105,1,87,0,120
+V0437,Portal Norte,Universidades,22,46,0,46,0,46
+V0438,Portal Sur,Universidades,8,105,1,93,1,120
+V0439,Universidades,Portal Norte,6,46,0,94,0,59
+V0440,Portal El Dorado,Universidades,19,37,0,78,0,47
+V0441,Universidades,Portal Norte,20,46,0,52,0,46
+V0442,Universidades,Portal Norte,13,46,0,34,0,46
+V0443,Universidades,Portal Norte,19,46,0,71,1,66
+V0444,Portal Sur,Universidades,20,105,1,65,0,106
+V0445,Ricaurte,Portal El Dorado,6,122,2,70,0,141
+V0446,Universidades,Portal Norte,17,46,0,67,0,52
+V0447,Portal Sur,Portal Norte,10,59,0,81,0,71
+V0448,Portal Sur,Portal Norte,16,59,0,59,1,68
+V0449,Portal El Dorado,Universidades,17,37,0,61,1,48
+V0450,Universidades,Portal Norte,6,46,0,63,1,70
+V0451,Portal Sur,Universidades,9,105,1,70,0,118
+V0452,Ricaurte,Portal El Dorado,13,122,2,72,0,131
+V0453,Ricaurte,Portal El Dorado,13,122,2,38,0,131
+V0454,Portal Norte,Portal Sur,6,59,0,40,0,60
+V0455,Portal Norte,Universidades,13,46,0,72,0,46
+V0456,Portal El Dorado,Universidades,8,37,0,52,1,48
+V0457,Universidades,Portal El Dorado,12,37,0,27,0,37
+V0458,Portal Sur,Portal Norte,15,59,0,47,1,60
+V0459,Universidades,Portal Norte,16,46,0,72,0,53
+V0460,Portal Norte,Universidades,18,46,0,84,1,62
+V0461,Portal Sur,Portal Norte,18,59,0,48,0,59
+V0462,Universidades,Portal El Dorado,10,37,0,58,1,39
+V0463,Portal Sur,Universidades,22,105,1,62,0,107
+V0464,Universidades,Portal El Dorado,20,37,0,73,0,40
+V0465,Universidades,Portal El Dorado,19,37,0,90,0,55
+V0466,Universidades,Portal Norte,22,46,0,66,0,46
+V0467,Portal Norte,Portal Sur,10,59,0,64,0,59
+V0468,Portal El Dorado,Universidades,16,37,0,99,0,46
+V0469,Universidades,Portal Norte,10,46,0,68,1,46
+V0470,Ricaurte,Portal El Dorado,13,122,2,55,1,128
+V0471,Portal Sur,Portal Norte,5,59,0,45,0,59
+V0472,Ricaurte,Portal El Dorado,9,122,2,84,1,142
+V0473,Portal Sur,Universidades,5,105,1,61,0,105
+V0474,Portal Sur,Portal Norte,13,59,0,76,0,65
+V0475,Universidades,Portal El Dorado,21,37,0,52,1,42
+V0476,Portal Norte,Universidades,14,46,0,68,1,49
+V0477,Portal Sur,Portal Norte,18,59,0,61,0,59
+V0478,Portal El Dorado,Universidades,10,37,0,76,0,37
+V0479,Universidades,Portal El Dorado,5,37,0,48,0,37
+V0480,Portal Norte,Universidades,12,46,0,39,0,46
+V0481,Portal El Dorado,Universidades,19,37,0,92,0,46
+V0482,Portal El Dorado,Universidades,15,37,0,51,1,37
+V0483,Portal El Dorado,Universidades,13,37,0,48,0,37
+V0484,Portal El Dorado,Universidades,21,37,0,64,1,41
+V0485,Portal Norte,Universidades,21,46,0,55,0,46
+V0486,Universidades,Portal El Dorado,22,37,0,43,0,37
+V0487,Portal Sur,Universidades,6,105,1,95,0,109
+V0488,Universidades,Portal Norte,12,46,0,50,0,46
+V0489,Universidades,Portal El Dorado,6,37,0,48,0,47
+V0490,Universidades,Portal El Dorado,14,37,0,46,0,37
+V0491,Portal Norte,Portal Sur,11,59,0,29,1,59
+V0492,Portal El Dorado,Universidades,21,37,0,35,0,39
+V0493,Universidades,Portal El Dorado,11,37,0,45,0,37
+V0494,Universidades,Portal Norte,21,46,0,37,1,46
+V0495,Portal El Dorado,Universidades,7,37,0,66,1,46
+V0496,Portal Norte,Universidades,6,46,0,78,0,57
+V0497,Portal El Dorado,Universidades,11,37,0,58,0,37
+V0498,Portal Norte,Portal Sur,13,59,0,51,0,59
+V0499,Portal Norte,Universidades,20,46,0,51,0,46
+V0500,Portal Sur,Portal Norte,17,59,0,81,1,74
+V0501,Portal Sur,Portal Norte,12,59,0,51,0,59
+V0502,Universidades,Portal Norte,5,46,0,35,0,46
+V0503,Portal Sur,Universidades,6,105,1,100,1,129
+V0504,Portal Norte,Universidades,12,46,0,55,0,46
+V0505,Portal Sur,Portal Norte,15,59,0,58,1,60
+V0506,Portal Sur,Universidades,12,105,1,61,1,115
+V0507,Portal Norte,Universidades,5,46,0,56,0,46
+V0508,Portal Sur,Universidades,19,105,1,69,0,126
+V0509,Universidades,Portal El Dorado,5,37,0,62,0,37
+V0510,Portal Sur,Universidades,11,105,1,54,0,105
+V0511,Portal Norte,Portal Sur,20,59,0,36,0,62
+V0512,Portal Norte,Universidades,13,46,0,57,1,50
+V0513,Portal Norte,Portal Sur,6,59,0,84,0,70
+V0514,Ricaurte,Portal El Dorado,22,122,2,54,1,127
+V0515,Portal Sur,Portal Norte,13,59,0,16,1,59
+V0516,Portal Norte,Universidades,14,46,0,48,0,46
+V0517,Portal Sur,Portal Norte,5,59,0,66,0,59
+V0518,Universidades,Portal Norte,8,46,0,81,0,60
+V0519,Universidades,Portal Norte,11,46,0,44,0,46
+V0520,Portal Norte,Portal Sur,20,59,0,62,0,59
+V0521,Universidades,Portal Norte,11,46,0,37,1,51
+V0522,Ricaurte,Portal El Dorado,9,122,2,78,0,141
+V0523,Ricaurte,Portal El Dorado,21,122,2,46,0,122
+V0524,Universidades,Portal El Dorado,22,37,0,59,0,37
+V0525,Portal Sur,Universidades,14,105,1,69,1,114
+V0526,Portal Norte,Portal Sur,21,59,0,50,1,59
+V0527,Portal Sur,Universidades,9,105,1,78,1,119
+V0528,Ricaurte,Portal El Dorado,11,122,2,23,0,122
+V0529,Portal Norte,Universidades,6,46,0,60,1,59
+V0530,Portal El Dorado,Universidades,22,37,0,54,0,37
+V0531,Ricaurte,Portal El Dorado,10,122,2,58,0,130
+V0532,Universidades,Portal Norte,21,46,0,56,0,48
+V0533,Portal Sur,Universidades,10,105,1,28,0,109
+V0534,Universidades,Portal Norte,18,46,0,66,1,62
+V0535,Universidades,Portal El Dorado,18,37,0,98,0,45
+V0536,Portal Norte,Universidades,6,46,0,83,1,64
+V0537,Universidades,Portal El Dorado,13,37,0,62,1,40
+V0538,Portal Norte,Portal Sur,20,59,0,58,1,66
+V0539,Portal Sur,Universidades,10,105,1,43,0,106
+V0540,Portal Norte,Universidades,14,46,0,88,1,52
+V0541,Portal El Dorado,Universidades,12,37,0,56,0,45
+V0542,Portal Norte,Portal Sur,19,59,0,65,0,66
+V0543,Ricaurte,Portal El Dorado,14,122,2,60,1,138
+V0544,Portal Norte,Universidades,9,46,0,100,0,61
+V0545,Universidades,Portal Norte,17,46,0,63,1,62
+V0546,Portal Norte,Portal Sur,6,59,0,76,0,72
+V0547,Universidades,Portal Norte,7,46,0,80,0,59
+V0548,Portal Norte,Universidades,10,46,0,65,0,46
+V0549,Universidades,Portal Norte,7,46,0,97,1,66
+V0550,Portal Sur,Universidades,21,105,1,97,1,112
+V0551,Universidades,Portal El Dorado,22,37,0,42,0,37
+V0552,Universidades,Portal El Dorado,12,37,0,60,1,41
+V0553,Universidades,Portal Norte,17,46,0,86,1,61
+V0554,Portal Norte,Portal Sur,11,59,0,27,0,59
+V0555,Ricaurte,Portal El Dorado,18,122,2,75,0,136
+V0556,Ricaurte,Portal El Dorado,11,122,2,66,0,125
+V0557,Universidades,Portal Norte,11,46,0,58,1,46
+V0558,Universidades,Portal El Dorado,9,37,0,74,0,43
+V0559,Universidades,Portal El Dorado,14,37,0,56,0,38
+V0560,Portal Norte,Universidades,22,46,0,48,0,46
+V0561,Portal Norte,Universidades,6,46,0,89,0,61
+V0562,Portal Sur,Universidades,13,105,1,42,1,110
+V0563,Universidades,Portal El Dorado,18,37,0,67,0,39
+V0564,Portal El Dorado,Universidades,16,37,0,78,0,43
+V0565,Portal El Dorado,Universidades,20,37,0,57,1,43
+V0566,Portal Sur,Portal Norte,20,59,0,62,0,59
+V0567,Ricaurte,Portal El Dorado,11,122,2,41,0,122
+V0568,Universidades,Portal Norte,20,46,0,41,0,46
+V0569,Portal Sur,Portal Norte,22,59,0,34,0,59
+V0570,Portal El Dorado,Universidades,10,37,0,31,1,37
+V0571,Ricaurte,Portal El Dorado,5,122,2,39,0,125
+V0572,Portal Sur,Portal Norte,13,59,0,71,0,59
+V0573,Portal Sur,Universidades,14,105,1,71,0,112
+V0574,Portal El Dorado,Universidades,22,37,0,57,1,40
+V0575,Portal Sur,Universidades,11,105,1,64,1,113
+V0576,Portal Sur,Universidades,13,105,1,61,0,105
+V0577,Portal Norte,Portal Sur,12,59,0,57,1,59
+V0578,Portal Norte,Universidades,8,46,0,69,1,52
+V0579,Portal Sur,Universidades,15,105,1,72,0,111
+V0580,Universidades,Portal El Dorado,12,37,0,65,0,46
+V0581,Portal El Dorado,Universidades,15,37,0,62,1,46
+V0582,Portal El Dorado,Universidades,18,37,0,94,1,58
+V0583,Ricaurte,Portal El Dorado,20,122,2,47,0,125
+V0584,Ricaurte,Portal El Dorado,6,122,2,36,0,131
+V0585,Portal Sur,Universidades,12,105,1,84,0,112
+V0586,Ricaurte,Portal El Dorado,22,122,2,67,1,135
+V0587,Portal Norte,Universidades,13,46,0,62,0,47
+V0588,Portal Sur,Universidades,9,105,1,100,0,121
+V0589,Portal Norte,Universidades,13,46,0,72,0,47
+V0590,Portal Sur,Universidades,11,105,1,22,1,113
+V0591,Portal El Dorado,Universidades,7,37,0,63,0,38
+V0592,Universidades,Portal Norte,7,46,0,70,1,60
+V0593,Portal Sur,Portal Norte,22,59,0,71,1,69
+V0594,Portal Sur,Universidades,15,105,1,24,0,105
+V0595,Portal Norte,Universidades,15,46,0,52,0,46
+V0596,Portal El Dorado,Universidades,7,37,0,87,0,50
+V0597,Universidades,Portal El Dorado,18,37,0,59,0,37
+V0598,Portal El Dorado,Universidades,15,37,0,73,1,49
+V0599,Portal El Dorado,Universidades,17,37,0,72,0,48
+V0600,Ricaurte,Portal El Dorado,13,122,2,72,1,133

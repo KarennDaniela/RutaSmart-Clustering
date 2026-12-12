@@ -1,0 +1,16 @@
+RUTASMART BOGOTA | APRENDIZAJE NO SUPERVISADO | DATOS SINTETICOS
+Viajes: 600 | Variables: 3
+ k   inercia  silueta
+ 2 1061.3329   0.3897
+ 3  712.6027   0.4366
+ 4  525.4393   0.4421
+ 5  412.1051   0.3754
+ 6  361.4888   0.3600
+K seleccionado: 4
+       viajes  tiempo_programado_min  ocupacion_pct  demora_min
+grupo                                                          
+1         291                  46.84          52.55        1.89
+2          84                 113.30          51.50        4.44
+3         148                  47.89          80.72       12.32
+4          77                 113.17          77.30       15.55
+Resultados guardados en resultados/
