@@ -59,3 +59,45 @@ Pendiente de grabar y publicar. Agregar el enlace accesible aquí.
 - [Scikit-learn: selección de k mediante silueta](https://scikit-learn.org/stable/auto_examples/cluster/plot_kmeans_silhouette_analysis.html).
 
 Proyecto académico exploratorio, no herramienta operacional. Material inicial preparado con asistencia de IA; los integrantes deben revisar, ejecutar y documentar sus aportes efectivos conforme a las reglas del curso.
+
+
+## Asignacion personalizada de viajes
+
+El sistema permite ingresar las caracteristicas de
+un viaje y determinar a cual de los cuatro grupos
+identificados mediante K-means pertenece.
+
+Para ejecutar esta funcionalidad:
+
+```bash
+py -3.13 asignacion.py
+```
+
+El usuario debe ingresar:
+
+- Tiempo programado del viaje.
+- Porcentaje de ocupacion.
+- Demora observada en minutos.
+
+El sistema asigna el viaje al grupo cuyo centroide
+se encuentra mas cercano en el espacio estandarizado.
+
+## Pruebas automatizadas adicionales
+
+Se incorporaron cuatro pruebas adicionales para
+comprobar la asignacion de grupos y la validacion
+de los datos ingresados.
+
+Para ejecutar todas las pruebas:
+
+```bash
+py -3.13 -m unittest test_modelo test_asignacion -v
+```
+
+Resultados obtenidos:
+
+- 10 pruebas ejecutadas.
+- 10 pruebas exitosas.
+- 0 errores.
+- 0 fallos.
+
